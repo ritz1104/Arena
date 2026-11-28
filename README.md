@@ -138,3 +138,9 @@ The tests run the real engine against a temporary `buzz_or_lose_test` database. 
 ## Sounds
 
 Built-in effects are synthesised in the browser with the Web Audio API, so no third-party audio files are bundled. In **Settings** you can enable or disable sound, set the volume, choose which screens play sound (keep it on just one device in the same room to avoid echo), preview each effect, and upload your own licensed audio for any event. Browsers only allow audio after a user interaction, so the live screen asks for one click to enable sound.
+
+
+
+
+Team Jhoony - https://drive.google.com/file/d/1IA11GBaXIYR1gwX7S5rYI7QH2ziXDGkP/view?usp=sharing
+Team hackholics - https://drive.google.com/file/d/1KwQnTXZ5f5htZ749ziMOV1YW26jKTTJA/view
